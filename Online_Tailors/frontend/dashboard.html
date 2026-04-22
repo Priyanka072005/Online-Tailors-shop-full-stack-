@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<div class="navbar">
+  <h2>TailorConnect</h2>
+
+  <div class="nav-right">
+    <span id="username"></span>
+    <button onclick="logout()">Logout</button>
+  </div>
+</div>
+
+
+<div class="main">
+
+  <h3>Services</h3>
+  <button class="my-orders-btn" onclick="goToOrders()">My Orders</button>
+<div class="grid">
+  
+
+  <div class="card" onclick="filterTailors('Blouse')">Blouse</div>
+  <div class="card" onclick="filterTailors('Kurta')">Kurta</div>
+  <div class="card" onclick="filterTailors('Men Wear')">Men Wear</div>
+  <div class="card" onclick="filterTailors('Women Wear')">Women Wear</div>
+  <div class="card" onclick="filterTailors('Altering')">Altering</div>
+
+</div>
+
+<hr>
+
+<div id="tailors"></div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

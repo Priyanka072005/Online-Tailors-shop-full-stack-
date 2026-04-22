@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tailor Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Create Tailor Profile</h2>
+
+  <form id="tailorForm">
+
+    <input type="text" id="shop_name" placeholder="Shop Name" required>
+
+    <select id="gender_type">
+      <option value="men">Men</option>
+      <option value="women">Women</option>
+      <option value="both">Both</option>
+    </select>
+
+    <input type="text" id="location" placeholder="Location">
+
+    <label>Open Time:</label>
+    <input type="time" id="open_time">
+
+    <label>Close Time:</label>
+    <input type="time" id="close_time">
+
+    <h3>Select Services</h3>
+
+    <div class="services">
+      <label><input type="checkbox" value="Blouse"> Blouse</label>
+      <label><input type="checkbox" value="Kurta"> Kurta</label>
+      <label><input type="checkbox" value="Men Wear"> Men Wear</label>
+      <label><input type="checkbox" value="Women Wear"> Women Wear</label>
+      <label><input type="checkbox" value="Altering"> Altering</label>
+    </div>
+
+    <button type="submit">Save Profile</button>
+
+  </form>
+
+</div>
+
+<script src="js/tailor.js"></script>
+</body>
+</html>
